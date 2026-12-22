@@ -1,0 +1,37 @@
+# To study if,if else ,if elif else statement in python 
+# Assignment 3
+# wap to find out gretest of 3 numbers 
+a=6
+b=7
+c=3
+if a>b and a>c:
+    print(a,"is gewtest number")
+elif b>a and b>c :
+    print(b,"is gretest number")
+else :
+    (c,"is gretest number")
+
+#wap to find whether given number is odd or even 
+#a=6
+if a % 2== 0 :
+   print(a,"is odd number")
+else :
+   print(a,"is even number")
+
+#wap write a C program to check ehether a character is uppercase or lowercase 
+x="hellow world"
+if x.islower():
+    print ("all letters in lowercase")
+elif x.isupper () :
+    print ("all letters is uppercase")
+else :
+    print ("the letter are in both lower and uppercase")
+
+#wap to find whether given input is number or charecter 
+y=input("inter the input")
+if y is digit () :
+   print ("input is a number")
+elif y is alpha () :
+   print ("input is a charecter")
+else :
+    print("inter is combination of both number and cherecter")
