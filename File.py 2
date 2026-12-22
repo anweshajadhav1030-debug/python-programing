@@ -1,0 +1,28 @@
+#to study arithametic , relational and logical operator and operands in python 
+#assignment 2
+# 1, wap to add two numbers in python 
+a=10
+b=15
+c=a+b
+print(c)
+
+# 2, wap to declare variables and display types of respective variables 
+a=10 
+print(type(a))
+p=2.5
+print(type(p))
+q="hello world"
+print(type(q))
+r=True
+print(type(r))
+s=[]
+print(type(s))
+t=()
+print(type(t))
+u={}
+print(type(u))
+v=set()
+print(type(v))
+
+# 3, wap to demonstrate type casting in python 
+a=5
