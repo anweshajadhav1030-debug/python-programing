@@ -1,0 +1,37 @@
+#To study loops in Python
+#Assignment 4
+#1. WAP to driplay even numbers from 1 to10 
+
+for i in range (1, 11):
+  if i % 2==0:
+   print (i)
+
+#2. WAP to add odd numbers from 1 to 10
+
+Sum  = 0
+for j in range (1, 11, 2):
+sum += j
+print (sum)
+
+#3. WA P to get the Fibonacci serie between 0 to 50
+
+a = 0
+b = 1
+print (a, end=" ")
+print (b, end = " ")
+while i<50:
+i= a + b
+if i > 50 :
+break
+print (i, end =" ")
+a = b
+b = i
+
+#4. WAP to remove the characters values  which have odd index values of  a given string 
+
+y= input("in enter the string : ")
+result=" "
+for i in range (len(y)):
+if i %  2 == 0:
+result +=y[i]
+Print (result)
