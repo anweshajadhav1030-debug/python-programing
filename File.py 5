@@ -1,0 +1,21 @@
+#Assignment 5
+x=min(1,2,3,4,5,6,7,8,9)
+y=max(1,2,3,4,5,6,7,8,9)
+print(x,y)
+
+x=abs(-2.3)
+print(x)
+
+y=pow(10,10)
+print(y)
+
+import math
+
+y=math.sqrt(81)
+print(y)
+
+z=math.ceil(4.4)
+print(z)
+
+z=math.floor(4.4)
+print(z)
